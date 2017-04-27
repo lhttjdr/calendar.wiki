@@ -1,7 +1,7 @@
 ** Not until all codes are upgraded to ES6, will I continue to add new features. **
 
 # Basic mathematical tools
-- [X] decimal: abstract layer of read number: (1) build-in number with Math object; (2) decimal.js
+- [X] decimal: abstract layer of real number: (1) [low precision] build-in number with Math object; (2) [high precision] third party library [decimal.js](http://mikemcl.github.io/decimal.js/)
 - [X] angle: degree (degree, minute, second) <--> radian (real number) <--> celestial coordinate (hour, minute, second), readable string <--> radian
 - [X] expression: calculator to evaluate expressions based on decimal
 - [x] 3d vector operations

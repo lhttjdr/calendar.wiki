@@ -1,8 +1,9 @@
-# Position of the Sun: VSOP87
-
+# Position of the Sun
+## VSOP87
 The semi-analytic planetary theory VSOP87 (French: Variations Séculaires des Orbites Planétaires, abbreviated as VSOP) was developed by the scientists at the Bureau des Longitudes in Paris, France.
 
-# Position of the Moon: ELP/MPP02
+# Position of the Moon
+## ELP/MPP02
 
 Éphéméride Lunaire Parisienne is a lunar theory developed by Jean Chapront, Michelle Chapront-Touzé, and others at the Bureau des Longitudes in the 1970s to 1990s.
 
@@ -14,15 +15,17 @@ It is not sufficiently accurate to predict the Moon's position. An attempt was m
 
 **Advatages of ELP**: It can be truncated to a lower level of accuracy for faster computation.
 
-# Precession and nutation: IAU1980 (nutation, 1982) & IAU2000 (precession)
+# Axial Precession and nutation
+## IAU1980 (nutation, 1982) & IAU2000 (precession)
 
 IAU(International Astronomical Union) precession-nutation model/theory.
 
-# ΔT: Polynomial expressions published by NASA
-
+# ΔT
 In precise timekeeping, ΔT (Delta T, delta-T, deltaT, or DT) is the time difference obtained by subtracting Universal Time (UT) from Terrestrial Time (TT): ΔT = TT − UT.
+- Polynomial expressions published by NASA
 
 # Atmospheric refraction
+The velocity of light through air decreasing with increased density, and the variation in air density is a function of height. Hence, the light will be bent.
 
-- Bennett, G.G. (1982). "The Calculation of Astronomical Refraction in Marine Navigation". Journal of Navigation. 35: 255–259
-- Sæmundsson, Þorsteinn (1986). "Astronomical Refraction". Sky and Telescope. 72: 70.
+- **apprent height-->real height**: Bennett, G.G. (1982). "The Calculation of Astronomical Refraction in Marine Navigation". Journal of Navigation. 35: 255–259
+- **real height--> apprent height**: Sæmundsson, Þorsteinn (1986). "Astronomical Refraction". Sky and Telescope. 72: 70.
