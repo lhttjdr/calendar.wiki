@@ -27,5 +27,5 @@ In precise timekeeping, ΔT (Delta T, delta-T, deltaT, or DT) is the time differ
 # Atmospheric refraction
 The velocity of light through air decreasing with increased density, and the variation in air density is a function of height. Hence, the light will be bent.
 
-- **apprent height-->real height**: Bennett, G.G. (1982). "The Calculation of Astronomical Refraction in Marine Navigation". Journal of Navigation. 35: 255–259
-- **real height--> apprent height**: Sæmundsson, Þorsteinn (1986). "Astronomical Refraction". Sky and Telescope. 72: 70.
+- **apparent height-->real height**: Bennett, G.G. (1982). "The Calculation of Astronomical Refraction in Marine Navigation". Journal of Navigation. 35: 255–259
+- **real height--> apparent height**: Sæmundsson, Þorsteinn (1986). "Astronomical Refraction". Sky and Telescope. 72: 70.
