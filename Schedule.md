@@ -1,86 +1,56 @@
 ** Not until all codes are upgraded to ES6, will I continue to add new features. **
 
-1. **[Finished]** Basic mathematical tools
+# Basic mathematical tools
+- [X] decimal: abstract layer of read number: (1) build-in number with Math object; (2) decimal.js
+- [X] angle: degree (degree, minute, second) <--> radian (real number) <--> celestial coordinate (hour, minute, second), readable string <--> radian
+- [X] expression: calculator to evaluate expressions based on decimal
+- [x] 3d vector operations
+- [x] quaternion (for 3d rotation)
+- [X] dual quaternion (for 3d transition & rotation)
 
-   - degree (degree, minute, second) ↔ radian (real number) ↔ celestial coordinate (hour, minute, second)
-   - 3d Vector operations
-   - Quaternion (for 3d rotation)
-   - Dual quaternion (for 3d transition & rotation)
+# 3d mathematical coordinate system
+- [X] cartesian coordinate system
+- [X] spherical coordinate system
+- [X] cartesian <--> spherical
 
-2. **[Finished]** 3d mathematical coordinate system
+# Celestial coordinate system
+- [X] Equatorial system (J2000)
+- [X] Ecliptic system
+- [X] Horizontal system
+- [ ] Equatorial <--> ecliptic
+- [ ] Equatorial <--> horizontal
 
-   - cartesian coordinate system
-   - spherical coordinate system
-   - cartesian ↔ spherical
+# Axial Procession
+- [ ] B1950
+- [X] IAU1976
+- [X] IAU2000
+- [X] P03
+- [X] B03
 
-3. **[Finished]** Celestial coordinate system
+# Nutation
+- [X] IAU 2000B
 
-   - Equatorial system (J2000)
-   - Ecliptic system
-   - Horizontal system
-   - Equatorial ↔ ecliptic
-   - Equatorial ↔ horizontal
+# Atmospheric refraction
+- [ ] Bennett, low precision, apparent altitude → true altitude
+- [ ] Meeus, 1999, highly accurate in 15~90°, apparent altitude → true altitude
+- [ ] Smart, 1980, highly accurate in 15~90°, apparent altitude → true altitude
+- [ ] 0~15°, Explanatory Supplement to the Astronomical Almanac
+- [X] Sæmundsson, true altitude --> apparent altitude
 
-4. **[Finished]** Procession
+# Position of the Sun
+- [ ] VSOP87
+- [ ] VS2000
 
-   - IAU1976
-   - IAU2000
-   - P03
+# Position of the Moon
+- [ ] ELP/MPP02
 
-5. **[Finished]** Nutation
+# ΔT
 
-   - IAU 2000B
+# Aberration of light
 
-6. **[Finished]** Atmospheric refraction
+# Syzygies of new moon
 
-   - Bennett, low precision, apparent altitude → true altitude
-   - Meeus, 1999, highly accurate in 15~90°, apparent altitude → true altitude
-   - Smart, 1980, highly accurate in 15~90°, apparent altitude → true altitude
-   - 0~15°, Explanatory Supplement to the Astronomical Almanac
-   - Sæmundsson, true altitude → apparent altitude
+# Chinese lunar calendar system
 
-7. Position of the Sun
-
-   - VSOP87
-
-8. Position of the Moon
-
-   - ELP/MPP02
-
-9. ΔT
-
-10. Aberration of light
-
-11. Syzygies of new moon
-
-12. Chinese lunar calendar system
-
-13. More
-
-    - eclipse
-
-## TODO
-
-### Position of the Sun
-
-Change to models of the Solar System produced at the Jet Propulsion Laboratory in Pasadena, California.
-
-- DE200: 1984~2002
-- DE405: 2003~2014
-- DE430: 2015~current Note: The full name is Jet Propulsion Laboratory Development Ephemeris (followed by a number), whose abbreviation is JPL DE(number), or just DE(number).
-
-### Position of the Moon
-
-None
-
-### Precession and nutation
-
-IAU 2006
-
-### ΔT:
-
-None
-
-### Atmospheric refraction
-
-Standards Of Fundamental Astronomy; SOFA Astrometry Tools (PDF) (Software version 11; Document 1.6 ed.), International Astronomical Union, 2014, pp. 12, 71–73, retrieved 23 June 2016
+# More
+- [ ] eclipse
