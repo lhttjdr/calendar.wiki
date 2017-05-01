@@ -24,21 +24,21 @@
 - [ ] B1950
 - [X] IAU1976
 - [X] IAU2000
-- [X] P03
+- [X] P03 / IAU2006
 - [X] B03
 
 # Nutation
 - [X] IAU 2000B
 
 # Atmospheric refraction
-- [ ] Bennett, low precision, apparent altitude → true altitude
-- [ ] Meeus, 1999, highly accurate in 15~90°, apparent altitude → true altitude
-- [ ] Smart, 1980, highly accurate in 15~90°, apparent altitude → true altitude
+- [X] Bennett, low precision, apparent altitude → true altitude
+- [X] Meeus, 1999, highly accurate in 15~90°, apparent altitude → true altitude
+- [X] Smart, 1980, highly accurate in 15~90°, apparent altitude → true altitude
 - [ ] 0~15°, Explanatory Supplement to the Astronomical Almanac
 - [X] Sæmundsson, true altitude --> apparent altitude
 
 # Position of the Sun
-- [ ] VSOP87
+- [X] VSOP87
 - [ ] VS2000
 
 # Position of the Moon
